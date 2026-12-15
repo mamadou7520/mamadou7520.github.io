@@ -238,3 +238,19 @@
 /* V0 3D (Bloc 1 · 06) : 70 % de la largeur, centrée */
 .vue-b1 figure.rp-3d-reduit, figure.rp-3d-reduit { width: 70%; margin-left: auto !important; margin-right: auto !important; }
 @media (max-width: 760px) { .rp-3d-reduit { width: 100%; } }
+
+/* Flèche U3 (Bloc 2 · 06) */
+.rp-fleche { width: min(860px,100%) !important; margin-top: 1.6rem; }
+.rp-fleche img { max-height: none !important; height: auto; }
+
+/* S11 / S22 (Bloc 2 · 08) : pleine largeur, légende lisible */
+.rp-s1122 { width: 100% !important; }
+.rp-s1122 img { max-height: none !important; height: auto; }
+
+/* Agrandissement des images au clic */
+.rp-agrandissable { cursor: zoom-in; }
+.rp-loupe { position: fixed; inset: 0; z-index: 200; background: rgba(3,5,11,.92); display: none; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; padding: 3rem 2rem 2rem; cursor: zoom-out; }
+.rp-loupe.ouvert { display: flex; }
+.rp-loupe img { max-width: 96vw; max-height: 82vh; object-fit: contain; background: #fff; box-shadow: 0 20px 60px rgba(0,0,0,.5); }
+.rp-loupe p { color: #DCE3EE; font-family: var(--f-data); font-size: .8rem; text-align: center; max-width: 900px; margin: 0; }
+.rp-loupe button { position: absolute; top: 1rem; right: 1.4rem; background: none; border: 0; color: #fff; font-size: 2.4rem; line-height: 1; cursor: pointer; }

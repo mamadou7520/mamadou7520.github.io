@@ -231,3 +231,29 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', demarrer); else demarrer();
 })();
+
+/* ---------- Agrandir une image de figure au clic ---------- */
+(function () {
+  function init() {
+    var voile = document.createElement('div');
+    voile.className = 'rp-loupe';
+    voile.innerHTML = '<img alt=""><p></p><button type="button" aria-label="Fermer">×</button>';
+    document.body.appendChild(voile);
+    var grande = voile.querySelector('img'), legende = voile.querySelector('p');
+    function fermer() { voile.classList.remove('ouvert'); }
+    voile.addEventListener('click', fermer);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fermer(); });
+    document.querySelectorAll('main figure img, .vue-portfolio figure img, #view-bloc1 figure img, #view-bloc2 figure img').forEach(function (img) {
+      if (img.closest('a, button, .rp-3d')) return;
+      img.classList.add('rp-agrandissable');
+      img.title = 'Cliquer pour agrandir';
+      img.addEventListener('click', function () {
+        grande.src = img.currentSrc || img.src; grande.alt = img.alt;
+        var cap = img.closest('figure').querySelector('figcaption');
+        legende.textContent = cap ? cap.textContent : '';
+        voile.classList.add('ouvert');
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
