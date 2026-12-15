@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pied prothétique · Rapport de projet · M. Diene &amp; N. Berisson</title>
+<meta name="description" content="Concevoir, calculer, imprimer et tester un pied prothétique en PLA pour un enfant de 8 ans.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/portfolio.css">
+<link rel="stylesheet" href="../../assets/css/rapport.css">
+</head>
+<body class="page-projet page-claire theme-ensam">
+<header class="barre">
+  <a class="marque rp-marque" href="index.html" aria-label="Aperçu du projet"><span class="rp-logo"><img src="../../assets/img/logos/arts-et-metiers.png" alt="Logo Arts et Métiers"></span><span class="rp-marque__txt"><span>M. Diene · N. Berisson</span><small>PGE1APP · Arts et Métiers</small></span></a>
+  <nav class="nav" aria-label="Navigation du projet">
+    <a class="cadran" href="../../index.html#projets"><span class="cadran__anneau"><svg viewBox="0 0 30 30"><circle class="fond" cx="15" cy="15" r="14"/><circle class="aiguille" cx="15" cy="15" r="14"/></svg><span class="cadran__point"></span></span><span class="libelle">Tous les projets</span></a>
+    <a class="cadran" href="#apercu"><span class="cadran__anneau"><svg viewBox="0 0 30 30"><circle class="fond" cx="15" cy="15" r="14"/><circle class="aiguille" cx="15" cy="15" r="14"/></svg><span class="cadran__point"></span></span><span class="libelle">Aperçu</span></a>
+    <a class="cadran" href="details.html#bloc1"><span class="cadran__anneau"><svg viewBox="0 0 30 30"><circle class="fond" cx="15" cy="15" r="14"/><circle class="aiguille" cx="15" cy="15" r="14"/></svg><span class="cadran__point"></span></span><span class="libelle">Détails</span></a>
+  </nav>
+</header>
+<main id="apercu" class="clair">
+  <section class="projet-tete">
+    <div class="conteneur projet-tete__grille">
+      <div class="revele">
+        <div class="plaque-logo "><img src="../../assets/img/logos/arts-et-metiers.png" alt="Arts et Métiers"><span>Arts et Métiers</span></div>
+        <h1>Pied prothétique pour enfant</h1>
+        <p class="chapeau">Concevoir, calculer, imprimer et tester un pied prothétique en PLA pour un enfant de 8 ans.</p>
+        <div class="badges"><span class="badge">Projet réalisé en binôme : Mamadou Diene &amp; Nathan Berisson</span><span class="badge">PGE1APP · 1re année · 2026</span><span class="badge">Impression 3D · PLA</span></div>
+      </div>
+      <div class="hublot revele"><img src="../../assets/img/pied/v-finale-hublot.jpg" alt="Pied prothétique imprimé, version finale"></div>
+    </div>
+  </section>
+
+  <section class="section" aria-label="Problème, objectif, résultats">
+    <div class="conteneur"><div class="trio"><article class="etape revele"><div class="etape__num">01</div><h2>Le problème</h2><p>Un enfant de 8 ans, amputé, chausse du 35. Il lui faut un pied d'une seule pièce, imprimé en 3D en PLA.</p><p>Il doit tenir 1080 N, soit 4 fois sa charge de 270 N, tout en fléchissant d'environ 23 mm pour accompagner la marche.</p></article><article class="etape revele"><div class="etape__num">02</div><h2>L'objectif</h2><p>Trouver une forme qui concilie souplesse et résistance, la prédire par le calcul (poutre, puis éléments finis), puis la vérifier par l'essai.</p><p>La démarche : prédire, mesurer, expliquer l'écart, puis reconcevoir.</p></article><article class="etape revele"><div class="etape__num">03</div><h2>Les résultats</h2><p>Une version finale en S avec une butée, imprimée en PLA. À 270 N : 22,9 mm mesurés pour 23,3 mm prédits.</p><p>Une fissure apparaît à 1028 N, soit 95 % de l'objectif. Sa cause est identifiée (encastrement) et la piste d'amélioration connue. Masse : 218 g, sous les 250 g visés.</p></article></div></div>
+  </section>
+
+  <!-- RP-INT:video -->
+  <section class="section" aria-labelledby="t-besoin" style="padding-top:0">
+    <div class="conteneur">
+      <div class="section__tete revele"><span class="surtitre">Le besoin</span><h2 class="titre-m" id="t-besoin">Tout part de la marche</h2></div>
+      <div class="rp-duo">
+        <figure class="rp-video revele">
+          <video src="../../assets/video/marche.mp4" poster="../../assets/video/marche.jpg" autoplay muted loop playsinline preload="auto" aria-label="Marche avec une botte prothétique pendant le TP d'analyse de la marche"></video>
+          <figcaption>Figure : marche avec une botte prothétique, TP d'analyse quantifiée de la marche</figcaption>
+        </figure>
+        <div class="revele">
+          <p>En TP d'analyse quantifiée de la marche, nous avons mesuré la marche d'un adulte, pieds nus puis avec une botte prothétique. Le moment de cheville tracé en fonction de l'angle donne la raideur à reproduire.</p>
+          <p>Pour un enfant de 27 kg, nous avons retenu un angle de dorsiflexion de 8° (Hu et al., 2023). C'est cette mesure qui fixe la cible de tout le projet.</p>
+          <div class="rp-cible"><div><b>270 N</b><span>charge de référence</span></div><div><b>23 mm</b><span>flèche visée</span></div><div><b>1080 N</b><span>à tenir sans rupture</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="t-chiffres" style="padding-top:0">
+    <div class="conteneur">
+      <div class="section__tete revele"><span class="surtitre">Instruments</span><h2 class="titre-m" id="t-chiffres">En chiffres</h2></div>
+      <div class="chiffres"><div class="chiffre revele"><div class="chiffre__cadran"><svg viewBox="0 0 150 150"><circle class="fond" cx="75" cy="75" r="70"/><circle class="grad" cx="75" cy="75" r="60"/><circle class="val" cx="75" cy="75" r="70" stroke-dasharray="433.0 439.8"/></svg><div><span class="chiffre__nombre">22,94</span><span class="chiffre__unite">mm à 270 N</span></div></div><p>Flèche mesurée, pour 23,3 mm prédits</p></div><div class="chiffre revele" style="--c:var(--ensam-or)"><div class="chiffre__cadran"><svg viewBox="0 0 150 150"><circle class="fond" cx="75" cy="75" r="70"/><circle class="grad" cx="75" cy="75" r="60"/><circle class="val" cx="75" cy="75" r="70" stroke-dasharray="418.6 439.8"/></svg><div><span class="chiffre__nombre">1028</span><span class="chiffre__unite">N</span></div></div><p>Début de fissure, pour 1080 N visés (95 %)</p></div><div class="chiffre revele"><div class="chiffre__cadran"><svg viewBox="0 0 150 150"><circle class="fond" cx="75" cy="75" r="70"/><circle class="grad" cx="75" cy="75" r="60"/><circle class="val" cx="75" cy="75" r="70" stroke-dasharray="383.5 439.8"/></svg><div><span class="chiffre__nombre">218</span><span class="chiffre__unite">g</span></div></div><p>Masse de la pièce, pour 250 g au maximum</p></div><div class="chiffre revele"><div class="chiffre__cadran"><svg viewBox="0 0 150 150"><circle class="fond" cx="75" cy="75" r="70"/><circle class="grad" cx="75" cy="75" r="60"/><circle class="val" cx="75" cy="75" r="70" stroke-dasharray="395.8 439.8"/></svg><div><span class="chiffre__nombre">13,5</span><span class="chiffre__unite">°</span></div></div><p>Angle de cheville à 27 N·m, entre cheville saine (8,8°) et prothèse (15°)</p></div></div>
+    </div>
+  </section>
+
+  <!-- RP-INT:3d-compar -->
+  <section class="section" aria-labelledby="t-3d" style="padding-top:0">
+    <div class="conteneur">
+      <div class="section__tete revele"><span class="surtitre">CAO</span><h2 class="titre-m" id="t-3d">Le pied en 3D</h2></div>
+      <figure class="revele" style="margin:0">
+        <div class="rp-3d rp-3d--apercu" data-modeles="v-finale,v0"></div>
+        <figcaption class="rp-legende-3d">Figure : modèles CAO exportés de 3DEXPERIENCE (STL). Choisir la V finale ou la V0, glisser pour tourner.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="t-compar" style="padding-top:0">
+    <div class="conteneur">
+      <div class="section__tete revele"><span class="surtitre">Évolution</span><h2 class="titre-m" id="t-compar">De la V0 à la V finale</h2></div>
+      <div class="rp-compar revele">
+        <div class="rp-compar__tete"><span></span><span>V0 · lame en L</span><span>V finale · ressort en S + butée</span></div>
+        <div class="rp-compar__ligne"><span>Flèche à 270 N<small>cible : 23 mm</small></span><span class="rp-compar__val">33,5 mm (+46 %)<i style="--v:100%"></i></span><span class="rp-compar__val nouveau">22,94 mm (−0,3 %)<i style="--v:68%"></i></span></div>
+        <div class="rp-compar__ligne"><span>Tenue<small>objectif : 1080 N sans rupture</small></span><span class="rp-compar__val">rupture à 736 N (68 %)<i style="--v:68%"></i></span><span class="rp-compar__val nouveau">fissure à 1028 N (95 %)<i style="--v:95%"></i></span></div>
+        <div class="rp-compar__ligne"><span>Lieu de la rupture<small></small></span><span class="rp-compar__val">congé du coin du L</span><span class="rp-compar__val nouveau">encastrement, bord de la platine</span></div>
+        <div class="rp-compar__ligne"><span>Masse<small>objectif : moins de 250 g</small></span><span class="rp-compar__val">224 g (CAO)<i style="--v:90%"></i></span><span class="rp-compar__val nouveau">218 g (pesée)<i style="--v:87%"></i></span></div>
+        <div class="rp-compar__ligne"><span>Angle de cheville à 27 N·m<small>cheville saine : 8,8°</small></span><span class="rp-compar__val">12,9° (extrapolé)</span><span class="rp-compar__val nouveau">13,5° (banc de déroulé)</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="t-galerie" style="padding-top:0">
+    <div class="conteneur">
+      <div class="section__tete revele"><span class="surtitre">Images</span><h2 class="titre-m" id="t-galerie">Le projet en images</h2></div>
+      <div class="galerie"><figure class="revele"><img src="../../image/vue iso.png" alt="V0 : lame en L, CAO paramétrée" loading="lazy"><figcaption>V0 : lame en L, CAO paramétrée</figcaption></figure><figure class="revele photo"><img src="../../assets/img/pied/essai-v0.jpg" alt="Essai de la V0 sur machine" loading="lazy"><figcaption>Essai de la V0 sur machine</figcaption></figure><figure class="revele"><img src="../../assets/img/pied/cao-v-finale.png" alt="V finale : lame en S et butée" loading="lazy"><figcaption>V finale : lame en S et butée</figcaption></figure><figure class="revele photo"><img src="../../assets/img/pied/v-finale.jpg" alt="V finale imprimée" loading="lazy"><figcaption>V finale imprimée</figcaption></figure><figure class="revele photo"><img src="../../assets/img/pied/fissure.jpg" alt="Fissure après l&#x27;essai final" loading="lazy"><figcaption>Fissure après l'essai final</figcaption></figure><figure class="revele photo"><img src="../../assets/img/pied/marche-aqm.jpg" alt="Analyse de la marche (TP AQM)" loading="lazy"><figcaption>Analyse de la marche (TP AQM)</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="conteneur seuil-zone revele">
+      <a class="seuil" href="details.html#bloc1">
+        <span class="seuil__anneau"><svg viewBox="0 0 132 132"><circle class="fond" cx="66" cy="66" r="62"/><circle class="grad" cx="66" cy="66" r="54"/><circle class="aiguille" cx="66" cy="66" r="62"/></svg><span class="seuil__fleche">↓</span></span>
+        <span class="seuil__libelle">Détails</span>
+      </a>
+      <p>Brevets, cahier des charges, calculs de poutre, matériau, CAO, éléments finis, essais et analyse de la rupture : toute la partie technique.</p>
+    </div>
+  </section>
+</main>
+<footer class="pied-page">© 2026 Mamadou DIENE &amp; Nathan BERISSON · PGE1APP · Arts et Métiers</footer>
+<script src="../../assets/js/portfolio.js"></script>
+<!-- RP-INT:3d -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/loaders/STLLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/utils/BufferGeometryUtils.js"></script>
+<script src="../../assets/3d/v-finale.js"></script>
+<script src="../../assets/3d/v0.js"></script>
+<script src="../../assets/js/viewer3d.js"></script>
+
+</body>
+</html>
