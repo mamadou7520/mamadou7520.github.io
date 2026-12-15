@@ -236,5 +236,5 @@
 @media (max-width: 700px) { .rp-indice span { display: none; } .rp-indice--graphe { margin: .4rem 0 0; } }
 
 /* V0 3D (Bloc 1 · 06) : 70 % de la largeur, centrée */
-.rp-3d-reduit { width: 70%; margin-inline: auto; }
+.vue-b1 figure.rp-3d-reduit, figure.rp-3d-reduit { width: 70%; margin-left: auto !important; margin-right: auto !important; }
 @media (max-width: 760px) { .rp-3d-reduit { width: 100%; } }
