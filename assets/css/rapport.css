@@ -254,3 +254,27 @@
 .rp-loupe img { max-width: 96vw; max-height: 82vh; object-fit: contain; background: #fff; box-shadow: 0 20px 60px rgba(0,0,0,.5); }
 .rp-loupe p { color: #DCE3EE; font-family: var(--f-data); font-size: .8rem; text-align: center; max-width: 900px; margin: 0; }
 .rp-loupe button { position: absolute; top: 1rem; right: 1.4rem; background: none; border: 0; color: #fff; font-size: 2.4rem; line-height: 1; cursor: pointer; }
+
+/* ---- Animations EF (Bloc 2 · 06) ---- */
+.rp-anim { margin-top: 2.2rem; padding: 1.4rem 1.5rem 1.2rem; background: var(--carte, #fff); border: 1px solid var(--filet); }
+.rp-anim__tete h3 { font-family: var(--f-titre); font-size: 1rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 400; margin: 0 0 .6rem; color: var(--ink); }
+.rp-anim__tete p { margin: 0 0 1rem; color: var(--ink-2, #334155); line-height: 1.6; }
+.rp-anim__compteur { display: flex; align-items: center; gap: 1.4rem; flex-wrap: wrap; margin-bottom: 1rem; font-size: .8rem; color: var(--ink-3); }
+.rp-anim__compteur b { display: inline-block; min-width: 7ch; margin-left: .35rem; font-family: var(--f-data); font-size: 1.3rem; font-weight: 500; color: var(--accent); }
+.rp-anim__compteur b.chaud { color: #C8102E; }
+.rp-anim__barre { position: relative; flex: 1; min-width: 160px; height: 6px; background: var(--filet); }
+.rp-anim__barre i { position: absolute; inset: 0 auto 0 0; width: 0; background: linear-gradient(90deg, #0000FF, #00B9FF, #00FF8B, #E7FF00, #FF5C00, #FF0000); }
+.rp-anim__barre em { position: absolute; top: -5px; width: 2px; height: 16px; background: var(--ink); }
+.rp-anim__barre em::after { content: "1080 N"; position: absolute; top: -1.2rem; left: 50%; transform: translateX(-50%); font-style: normal; font-family: var(--f-data); font-size: .62rem; color: var(--ink-3); white-space: nowrap; }
+.rp-anim__pause { border: 1px solid var(--filet); background: none; padding: .4rem .8rem; cursor: pointer; font-family: var(--f-titre); font-size: .56rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2, #334155); }
+.rp-anim__pause:hover { border-color: var(--accent); color: var(--accent); }
+.rp-anim__duo { width: 100% !important; }
+.rp-anim__cadre { position: relative; background: #fff; }
+.rp-anim__cadre video { display: block; width: 100%; height: auto; aspect-ratio: 1100 / 1134; object-fit: contain; background: #fff; }
+.rp-anim__legende { font-family: var(--f-data); font-size: .62rem; color: #1E293B; margin: 0 0 .6rem; }
+.rp-anim__legende b { display: block; font-weight: 500; margin-bottom: .3rem; }
+.rp-anim__legende ul { list-style: none; margin: 0; padding: 0; display: flex; }
+.rp-anim__legende li { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: .2rem; }
+.rp-anim__legende i { display: block; height: 10px; }
+.rp-anim__legende span { white-space: nowrap; color: var(--ink-3); }
+.rp-anim__note { margin: .8rem 0 0; font-size: .74rem; color: var(--ink-3); line-height: 1.5; }

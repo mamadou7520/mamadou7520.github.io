@@ -257,3 +257,58 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+
+/* ---------- Animations EF : vidéos synchronisées + compteur force / déplacement ---------- */
+(function () {
+  function fr(v, n) { return v.toFixed(n).replace('.', ','); }
+  function forcePour(d) {
+    var c = (window.RP_DONNEES || {}).ef20; if (!c) return null;
+    if (d >= c[c.length - 1][0]) return null;              // au-delà de la courbe EF
+    for (var i = 1; i < c.length; i++) if (c[i][0] >= d) {
+      var a = c[i - 1], b = c[i]; return a[1] + (b[1] - a[1]) * (d - a[0]) / (b[0] - a[0]);
+    }
+    return null;
+  }
+  function deplPour(F) {
+    var c = (window.RP_DONNEES || {}).ef20; if (!c) return null;
+    for (var i = 1; i < c.length; i++) if (c[i][1] >= F) {
+      var a = c[i - 1], b = c[i]; return a[0] + (b[0] - a[0]) * (F - a[1]) / (b[1] - a[1]);
+    }
+    return null;
+  }
+  function init(el) {
+    var vids = el.querySelectorAll('video'); if (!vids.length) return;
+    var maitre = vids[0], t0 = +el.dataset.t0, rampe = +el.dataset.rampe, dmax = +el.dataset.dmax;
+    var sF = el.querySelector('[data-anim=F]'), sD = el.querySelector('[data-anim=d]');
+    var barre = el.querySelector('.rp-anim__barre i'), repere = el.querySelector('.rp-anim__barre em');
+    var bouton = el.querySelector('.rp-anim__pause'), enPause = false, visible = false;
+    var d1080 = deplPour(1080); if (repere && d1080) repere.style.left = (100 * d1080 / dmax) + '%';
+    function maj() {
+      var t = maitre.currentTime || 0;
+      var d = Math.min(Math.max((t - t0) / rampe, 0), 1) * dmax;
+      var F = forcePour(d);
+      sD.textContent = fr(d, 1) + ' mm';
+      sF.textContent = F === null ? '> 1190 N' : Math.round(F / 10) * 10 + ' N';
+      sF.classList.toggle('chaud', F === null || F >= 1080);
+      barre.style.width = (100 * d / dmax) + '%';
+      for (var i = 1; i < vids.length; i++) if (Math.abs(vids[i].currentTime - t) > 0.12) vids[i].currentTime = t;
+    }
+    function jouer() { vids.forEach(function (v) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }); }
+    function arreter() { vids.forEach(function (v) { v.pause(); }); }
+    setInterval(function () { if (visible && !enPause) maj(); }, 50);
+    maitre.addEventListener('seeked', maj);
+    bouton.addEventListener('click', function () {
+      enPause = !enPause;
+      if (enPause) { arreter(); bouton.textContent = '▶ Lecture'; } else { jouer(); bouton.textContent = '❚❚ Pause'; }
+    });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        visible = es[0].isIntersecting;
+        if (visible && !enPause) jouer(); else arreter();
+      }, { threshold: 0.25 }).observe(el);
+    } else { visible = true; jouer(); }
+    maj();
+  }
+  function demarrer() { document.querySelectorAll('.rp-anim').forEach(init); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', demarrer); else demarrer();
+})();
