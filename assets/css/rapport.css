@@ -268,7 +268,8 @@
 .rp-anim__barre em::after { content: "1080 N"; position: absolute; top: -1.2rem; left: 50%; transform: translateX(-50%); font-style: normal; font-family: var(--f-data); font-size: .62rem; color: var(--ink-3); white-space: nowrap; }
 .rp-anim__pause { border: 1px solid var(--filet); background: none; padding: .4rem .8rem; cursor: pointer; font-family: var(--f-titre); font-size: .56rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2, #334155); }
 .rp-anim__pause:hover { border-color: var(--accent); color: var(--accent); }
-.rp-anim__duo { width: 100% !important; }
+.rp-anim__duo { width: 75% !important; margin-left: auto !important; margin-right: auto !important; }
+@media (max-width: 860px) { .rp-anim__duo { width: 100% !important; } }
 .rp-anim__cadre { position: relative; background: #fff; }
 .rp-anim__cadre video { display: block; width: 100%; height: auto; aspect-ratio: 1100 / 1134; object-fit: contain; background: #fff; }
 .rp-anim__legende { font-family: var(--f-data); font-size: .62rem; color: #1E293B; margin: 0 0 .6rem; }
@@ -278,3 +279,4 @@
 .rp-anim__legende i { display: block; height: 10px; }
 .rp-anim__legende span { white-space: nowrap; color: var(--ink-3); }
 .rp-anim__note { margin: .8rem 0 0; font-size: .74rem; color: var(--ink-3); line-height: 1.5; }
+.rp-anim__legende ul:has(li:nth-child(12)) li:nth-child(even) span { visibility: hidden; }
