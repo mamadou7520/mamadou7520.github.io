@@ -7,8 +7,9 @@
 <meta name="description" content="Concevoir, calculer, imprimer et tester un pied prothétique en PLA pour un enfant de 8 ans.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/css/portfolio.css?v=20261215f">
-<link rel="stylesheet" href="../../assets/css/rapport.css?v=20261215f">
+<link rel="stylesheet" href="../../assets/css/portfolio.css?v=20261219a">
+<link rel="stylesheet" href="../../assets/css/rapport.css?v=20261219a">
+<script>function choisirLangue(a,l){try{localStorage.setItem("langue",l)}catch(e){}location.href=a.getAttribute("href").split("#")[0]+location.hash;return false}(function(){try{var p=localStorage.getItem("langue"),l=document.documentElement.lang;if(!p||p===l)return;var u=location.pathname;if(/\/$/.test(u))u+="index.html";var v=l==="fr"?u.replace(/\.html$/,".en.html"):u.replace(/\.en\.html$/,".html");if(v!==u)location.replace(v+location.search+location.hash)}catch(e){}})()</script>
 </head>
 <body class="page-projet page-claire theme-ensam">
 <header class="barre">
@@ -17,6 +18,7 @@
     <a class="cadran" href="../../index.html#projets"><span class="cadran__anneau"><svg viewBox="0 0 30 30"><circle class="fond" cx="15" cy="15" r="14"/><circle class="aiguille" cx="15" cy="15" r="14"/></svg><span class="cadran__point"></span></span><span class="libelle">Tous les projets</span></a>
     <a class="cadran" href="#apercu"><span class="cadran__anneau"><svg viewBox="0 0 30 30"><circle class="fond" cx="15" cy="15" r="14"/><circle class="aiguille" cx="15" cy="15" r="14"/></svg><span class="cadran__point"></span></span><span class="libelle">Aperçu</span></a>
     <a class="cadran" href="details.html#bloc1"><span class="cadran__anneau"><svg viewBox="0 0 30 30"><circle class="fond" cx="15" cy="15" r="14"/><circle class="aiguille" cx="15" cy="15" r="14"/></svg><span class="cadran__point"></span></span><span class="libelle">Détails</span></a>
+    <span class="langue" role="group" aria-label="Langue / Language"><a href="index.html" hreflang="fr" lang="fr" aria-current="true" onclick="return choisirLangue(this,'fr')">FR</a><a href="index.en.html" hreflang="en" lang="en" onclick="return choisirLangue(this,'en')">EN</a></span>
   </nav>
 </header>
 <main id="apercu" class="clair">

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Prosthetic foot · Project report · M. Diene &amp; N. Berisson</title>
+<meta content="Design, calculate, 3D print and test a PLA prosthetic foot for an 8-year-old child." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&amp;family=Manrope:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="../../assets/css/portfolio.css?v=20261219a" rel="stylesheet"/>
+<link href="../../assets/css/rapport.css?v=20261219a" rel="stylesheet"/>
+<script>function choisirLangue(a,l){try{localStorage.setItem("langue",l)}catch(e){}location.href=a.getAttribute("href").split("#")[0]+location.hash;return false}(function(){try{var p=localStorage.getItem("langue"),l=document.documentElement.lang;if(!p||p===l)return;var u=location.pathname;if(/\/$/.test(u))u+="index.en.html";var v=l==="fr"?u.replace(/\.html$/,".en.html"):u.replace(/\.en\.html$/,".html");if(v!==u)location.replace(v+location.search+location.hash)}catch(e){}})()</script>
+</head>
+<body class="page-projet page-claire theme-ensam">
+<header class="barre">
+<a aria-label="Project overview" class="marque rp-marque" href="index.en.html"><span class="rp-logo"><img alt="Arts et Métiers logo" src="../../assets/img/logos/arts-et-metiers.png"/></span><span class="rp-marque__txt"><span>M. Diene · N. Berisson</span><small>PGE1APP · Arts et Métiers</small></span></a>
+<nav aria-label="Project navigation" class="nav">
+<a class="cadran" href="../../index.en.html#projets"><span class="cadran__anneau"><svg viewBox="0 0 30 30"><circle class="fond" cx="15" cy="15" r="14"/><circle class="aiguille" cx="15" cy="15" r="14"/></svg><span class="cadran__point"></span></span><span class="libelle">All projects</span></a>
+    <a class="cadran" href="#apercu"><span class="cadran__anneau"><svg viewbox="0 0 30 30"><circle class="fond" cx="15" cy="15" r="14"></circle><circle class="aiguille" cx="15" cy="15" r="14"></circle></svg><span class="cadran__point"></span></span><span class="libelle">Overview</span></a>
+<a class="cadran" href="details.en.html#bloc1"><span class="cadran__anneau"><svg viewbox="0 0 30 30"><circle class="fond" cx="15" cy="15" r="14"></circle><circle class="aiguille" cx="15" cy="15" r="14"></circle></svg><span class="cadran__point"></span></span><span class="libelle">Details</span></a>
+<span aria-label="Langue / Language" class="langue" role="group"><a href="index.html" hreflang="fr" lang="fr" onclick="return choisirLangue(this,'fr')">FR</a><a aria-current="true" href="index.en.html" hreflang="en" lang="en" onclick="return choisirLangue(this,'en')">EN</a></span>
+</nav>
+</header>
+<main class="clair" id="apercu">
+<section class="projet-tete">
+<div class="conteneur projet-tete__grille">
+<div class="revele">
+<div class="plaque-logo"><img alt="Arts et Métiers" src="../../assets/img/logos/arts-et-metiers.png"/><span>Arts et Métiers</span></div>
+<h1>Prosthetic foot for a child</h1>
+<p class="chapeau">Design, calculate, 3D print and test a PLA prosthetic foot for an 8-year-old child.</p>
+<div class="badges"><span class="badge">Project carried out in pairs: Mamadou Diene &amp; Nathan Berisson</span><span class="badge">PGE1APP · first year · 2026</span><span class="badge">3D printing · PLA</span></div>
+</div>
+<div class="hublot revele"><img alt="Printed prosthetic foot, final version" src="../../assets/img/pied/v-finale-hublot.jpg"/></div>
+</div>
+</section>
+<section aria-label="Problem, objective, results" class="section">
+<div class="conteneur"><div class="trio"><article class="etape revele"><div class="etape__num">01</div><h2>The problem</h2><p>An 8-year-old amputee child wears shoe size 35 (EU). They need a one-piece foot, 3D printed in PLA.</p><p>It must withstand 1080 N, i.e. 4 times the child's 270 N load, while deflecting by about 23 mm to accompany walking.</p></article><article class="etape revele"><div class="etape__num">02</div><h2>The objective</h2><p>Find a shape that reconciles flexibility and strength, predict its behaviour by calculation (beam theory, then finite elements), then check it by testing.</p><p>The approach: predict, measure, explain the gap, then redesign.</p></article><article class="etape revele"><div class="etape__num">03</div><h2>The results</h2><p>A final S-shaped version with a stop, printed in PLA. At 270 N: 22.9 mm measured against 23.3 mm predicted.</p><p>A crack appears at 1028 N, i.e. 95% of the target. Its cause has been identified (the clamped end) and the way to improve it is known. Mass: 218 g, below the 250 g target.</p></article></div></div>
+</section>
+<!-- RP-INT:video -->
+<section aria-labelledby="t-besoin" class="section" style="padding-top:0">
+<div class="conteneur">
+<div class="section__tete revele"><span class="surtitre">The need</span><h2 class="titre-m" id="t-besoin">It all starts with walking</h2></div>
+<div class="rp-duo">
+<figure class="rp-video revele">
+<video aria-label="Walking with a prosthetic boot during the gait analysis lab session" autoplay="" loop="" muted="" playsinline="" poster="../../assets/video/marche.jpg" preload="auto" src="../../assets/video/marche.mp4"></video>
+<figcaption>Figure: walking with a prosthetic boot, quantitative gait analysis lab session</figcaption>
+</figure>
+<div class="revele">
+<p>In a quantitative gait analysis lab session, we measured an adult's gait, first barefoot and then with a prosthetic boot. The ankle moment plotted against the ankle angle gives the stiffness to reproduce.</p>
+<p>For a 27 kg child, we chose a dorsiflexion angle of 8° (Hu et al., 2023). This measurement sets the target for the whole project.</p>
+<div class="rp-cible"><div><b>270 N</b><span>reference load</span></div><div><b>23 mm</b><span>target deflection</span></div><div><b>1080 N</b><span>to withstand without failure</span></div></div>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby="t-chiffres" class="section" style="padding-top:0">
+<div class="conteneur">
+<div class="section__tete revele"><span class="surtitre">Instruments</span><h2 class="titre-m" id="t-chiffres">Key figures</h2></div>
+<div class="chiffres"><div class="chiffre revele"><div class="chiffre__cadran"><svg viewbox="0 0 150 150"><circle class="fond" cx="75" cy="75" r="70"></circle><circle class="grad" cx="75" cy="75" r="60"></circle><circle class="val" cx="75" cy="75" r="70" stroke-dasharray="433.0 439.8"></circle></svg><div><span class="chiffre__nombre">22.94</span><span class="chiffre__unite">mm at 270 N</span></div></div><p>Measured deflection, against 23.3 mm predicted</p></div><div class="chiffre revele" style="--c:var(--ensam-or)"><div class="chiffre__cadran"><svg viewbox="0 0 150 150"><circle class="fond" cx="75" cy="75" r="70"></circle><circle class="grad" cx="75" cy="75" r="60"></circle><circle class="val" cx="75" cy="75" r="70" stroke-dasharray="418.6 439.8"></circle></svg><div><span class="chiffre__nombre">1028</span><span class="chiffre__unite">N</span></div></div><p>Crack initiation, against a 1080 N target (95%)</p></div><div class="chiffre revele"><div class="chiffre__cadran"><svg viewbox="0 0 150 150"><circle class="fond" cx="75" cy="75" r="70"></circle><circle class="grad" cx="75" cy="75" r="60"></circle><circle class="val" cx="75" cy="75" r="70" stroke-dasharray="383.5 439.8"></circle></svg><div><span class="chiffre__nombre">218</span><span class="chiffre__unite">g</span></div></div><p>Mass of the part, for a 250 g maximum</p></div><div class="chiffre revele"><div class="chiffre__cadran"><svg viewbox="0 0 150 150"><circle class="fond" cx="75" cy="75" r="70"></circle><circle class="grad" cx="75" cy="75" r="60"></circle><circle class="val" cx="75" cy="75" r="70" stroke-dasharray="395.8 439.8"></circle></svg><div><span class="chiffre__nombre">13.5</span><span class="chiffre__unite">°</span></div></div><p>Ankle angle at 27 N·m, between a healthy ankle (8.8°) and a prosthesis (15°)</p></div></div>
+</div>
+</section>
+<!-- RP-INT:3d-compar -->
+<section aria-labelledby="t-3d" class="section" style="padding-top:0">
+<div class="conteneur">
+<div class="section__tete revele"><span class="surtitre">CAD</span><h2 class="titre-m" id="t-3d">The foot in 3D</h2></div>
+<figure class="revele" style="margin:0">
+<div class="rp-3d rp-3d--apercu" data-modeles="v-finale,v0"></div>
+<figcaption class="rp-legende-3d">Figure: CAD models exported from 3DEXPERIENCE (STL). Choose the final version or V0, drag to rotate.</figcaption>
+</figure>
+</div>
+</section>
+<section aria-labelledby="t-compar" class="section" style="padding-top:0">
+<div class="conteneur">
+<div class="section__tete revele"><span class="surtitre">Evolution</span><h2 class="titre-m" id="t-compar">From V0 to the final version</h2></div>
+<div class="rp-compar revele">
+<div class="rp-compar__tete"><span></span><span>V0 · L-shaped blade</span><span>Final version · S-shaped spring + stop</span></div>
+<div class="rp-compar__ligne"><span>Deflection at 270 N<small>target: 23 mm</small></span><span class="rp-compar__val">33.5 mm (+46%)<i style="--v:100%"></i></span><span class="rp-compar__val nouveau">22.94 mm (−0.3%)<i style="--v:68%"></i></span></div>
+<div class="rp-compar__ligne"><span>Strength<small>target: 1080 N without failure</small></span><span class="rp-compar__val">failure at 736 N (68%)<i style="--v:68%"></i></span><span class="rp-compar__val nouveau">crack at 1028 N (95%)<i style="--v:95%"></i></span></div>
+<div class="rp-compar__ligne"><span>Failure location<small></small></span><span class="rp-compar__val">fillet at the corner of the L</span><span class="rp-compar__val nouveau">clamped end, edge of the mounting plate</span></div>
+<div class="rp-compar__ligne"><span>Mass<small>target: under 250 g</small></span><span class="rp-compar__val">224 g (CAD)<i style="--v:90%"></i></span><span class="rp-compar__val nouveau">218 g (weighed)<i style="--v:87%"></i></span></div>
+<div class="rp-compar__ligne"><span>Ankle angle at 27 N·m<small>healthy ankle: 8.8°</small></span><span class="rp-compar__val">12.9° (extrapolated)</span><span class="rp-compar__val nouveau">13.5° (roll-over test bench)</span></div>
+</div>
+</div>
+</section>
+<section aria-labelledby="t-galerie" class="section" style="padding-top:0">
+<div class="conteneur">
+<div class="section__tete revele"><span class="surtitre">Images</span><h2 class="titre-m" id="t-galerie">The project in pictures</h2></div>
+<div class="galerie"><figure class="revele"><img alt="V0: L-shaped blade, parametric CAD" loading="lazy" src="../../image/vue iso.png"/><figcaption>V0: L-shaped blade, parametric CAD</figcaption></figure><figure class="revele photo"><img alt="Testing V0 on the test machine" loading="lazy" src="../../assets/img/pied/essai-v0.jpg"/><figcaption>Testing V0 on the test machine</figcaption></figure><figure class="revele"><img alt="Final version: S-shaped blade and stop" loading="lazy" src="../../assets/img/pied/cao-v-finale.png"/><figcaption>Final version: S-shaped blade and stop</figcaption></figure><figure class="revele photo"><img alt="Printed final version" loading="lazy" src="../../assets/img/pied/v-finale.jpg"/><figcaption>Printed final version</figcaption></figure><figure class="revele photo"><img alt="Crack after the final test" loading="lazy" src="../../assets/img/pied/fissure.jpg"/><figcaption>Crack after the final test</figcaption></figure><figure class="revele photo"><img alt="Gait analysis (quantitative gait analysis lab)" loading="lazy" src="../../assets/img/pied/marche-aqm.jpg"/><figcaption>Gait analysis (quantitative gait analysis lab)</figcaption></figure></div>
+</div>
+</section>
+<section class="section" style="padding-top:0">
+<div class="conteneur seuil-zone revele">
+<a class="seuil" href="details.en.html#bloc1">
+<span class="seuil__anneau"><svg viewbox="0 0 132 132"><circle class="fond" cx="66" cy="66" r="62"></circle><circle class="grad" cx="66" cy="66" r="54"></circle><circle class="aiguille" cx="66" cy="66" r="62"></circle></svg><span class="seuil__fleche">↓</span></span>
+<span class="seuil__libelle">Details</span>
+</a>
+<p>Patents, functional specification, beam calculations, material, CAD, finite elements, tests and failure analysis: the full technical content.</p>
+</div>
+</section>
+</main>
+<footer class="pied-page">© 2026 Mamadou DIENE &amp; Nathan BERISSON · PGE1APP · Arts et Métiers</footer>
+<script src="../../assets/js/portfolio.en.js?v=20261215f"></script>
+<!-- RP-INT:3d -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/loaders/STLLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/utils/BufferGeometryUtils.js"></script>
+<script src="../../assets/3d/v-finale.js"></script>
+<script src="../../assets/3d/v0.js"></script>
+<script src="../../assets/js/viewer3d.js?v=20261215f"></script>
+</body>
+</html>

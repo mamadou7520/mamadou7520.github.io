@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Michroma&amp;family=Manrope:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/><style>
+body{margin:0;padding:0 2px;color:#3E4858;background:#F3F5F8;font:15px/1.6 Manrope,system-ui,sans-serif}
+h1{font:400 1rem/1.4 Michroma,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#141A24;margin:0 0 .6rem}
+h2{font:400 .82rem/1.4 Michroma,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#141A24;margin:2.2rem 0 .9rem}
+p{margin:0 0 .9rem;white-space:pre-wrap}strong,b{color:#141A24;font-weight:600}
+.table-wrap{overflow-x:auto;margin:1.2rem 0 1.8rem}
+table{width:100%;border-collapse:collapse;font:12.5px/1.5 "IBM Plex Mono",monospace;min-width:760px;background:transparent}
+th,td{padding:.55rem .6rem;border:0;border-bottom:1px solid rgba(20,32,52,.13);text-align:left;vertical-align:top}
+th{background:transparent;color:#69758A;font-weight:500;border-bottom:1px solid #7F2060}
+td:first-child{color:#7F2060}
+tr:nth-child(even) td{background:transparent}
+@media(max-width:640px){table{font-size:12px}}</style></head><body>
+<h1>Functional Specification — One-piece prosthetic foot</h1>
+<p>ENSAM project — Additively manufactured prosthetic foot for an 8-year-old child</p>
+<div class="table-wrap"><table><tbody>
+<tr>
+<th><p>Function</p></th>
+<th><p>Function statement</p></th>
+<th><p>Assessment criterion</p></th>
+<th><p>Required level</p></th>
+<th><p>Tolerance range</p></th>
+<th><p>Flexibility</p></th>
+</tr>
+<tr>
+<td><p>MF</p></td>
+<td><p>Allow the child to move around every day (walking, playing) while keeping them stable, repeatedly supporting their weight, and returning the energy stored during stance to propel the step without extra metabolic effort.</p></td>
+<td><p>Weight</p><p>Impact energy</p><p>Stiffness K</p><p>Energy return coefficient</p></td>
+<td><p>4×27 kg = 108 kg ⇒ 1059 N (g = 9.81 m/s²)</p><p>270 N</p><p>K ≈ 11.7 N/mm (270 N for 23 mm of deflection)</p><p>≥ 80%</p></td>
+<td><p>± 200 N</p><p>± 50 N</p><p>—</p><p>− 10%</p></td>
+<td><p>F0</p></td>
+</tr>
+<tr>
+<td><p>CF1</p></td>
+<td><p>Withstand the outdoor environment (water, sand, etc.)</p></td>
+<td><p>Ingress protection rating (IP)</p></td>
+<td><p>IP55</p></td>
+<td><p>N/A</p></td>
+<td><p>F1</p></td>
+</tr>
+<tr>
+<td><p>CF2</p></td>
+<td><p>Allow the foot to be assembled to the attachment “cone” on the residual limb</p></td>
+<td><p>Attachment envelope</p></td>
+<td><p>M5 on a 30 mm square bolt pattern</p></td>
+<td><p>± 0.1 mm</p></td>
+<td><p>F1</p></td>
+</tr>
+<tr>
+<td><p>CF3</p></td>
+<td><p>One-piece part</p></td>
+<td><p>Number of parts</p></td>
+<td><p>1</p></td>
+<td><p>N/A</p></td>
+<td><p>F0</p></td>
+</tr>
+<tr>
+<td><p>CF4</p></td>
+<td><p>Cushion the (prosthetic) foot strike</p></td>
+<td><p>Stiffness K</p></td>
+<td><p>K ≈ 11.7 N/mm (270 N for 23 mm of deflection)</p></td>
+<td></td>
+<td><p>F0</p></td>
+</tr>
+<tr>
+<td><p>CF5</p></td>
+<td><p>Part produced by additive manufacturing</p></td>
+<td><p>Manufacturing tool</p></td>
+<td><p>3D printer</p></td>
+<td><p>Use of supports</p></td>
+<td><p>F1</p></td>
+</tr>
+<tr>
+<td><p>CF6</p></td>
+<td><p>Match the user's shoe size at a reasonable height</p></td>
+<td><p>Shoe size</p><p>Height</p></td>
+<td><p>Size 35 (EU)</p><p>½ × shoe size ⇒ 22.4 cm / 11.2 cm</p></td>
+<td><p>± 4 mm</p><p>± 4 mm</p></td>
+<td><p>F1</p></td>
+</tr>
+<tr>
+<td><p>CF7</p></td>
+<td><p>Everyday use</p></td>
+<td><p>Service life of the foot</p></td>
+<td><p>6 months</p></td>
+<td><p>≥ 6 months</p></td>
+<td><p>F1</p></td>
+</tr>
+<tr>
+<td><p>CF8</p></td>
+<td><p>Appearance suited to an 8-year-old child</p></td>
+<td><p>Likert scale</p></td>
+<td><p>Rated at least acceptable by the user</p></td>
+<td><p>Ugly – not great – OK – nice – really nice (adapted to the user's age)</p></td>
+<td><p>F2</p></td>
+</tr>
+<tr>
+<td><p>CF9</p></td>
+<td><p>Follow the child's growth cycle without oversizing the structural service life of the device</p></td>
+<td><p>Replacement cycle</p></td>
+<td><p>6 months (average time before a change of shoe size at this age)</p></td>
+<td><p>+ 2 / − 0 months</p></td>
+<td><p>F1</p></td>
+</tr>
+<tr>
+<td><p>CF10</p></td>
+<td><p>Keep the mass as low as possible to limit the extra metabolic cost of walking</p></td>
+<td><p>Total mass of the part</p></td>
+<td><p>Target &lt; 250 g</p></td>
+<td><p>N/A (upper limit)</p></td>
+<td><p>F1</p></td>
+</tr>
+<tr>
+<td><p>CF11</p></td>
+<td><p>Withstand, in fatigue, a number of load cycles representative of everyday use over the whole target service life, without failure or significant loss of stiffness</p></td>
+<td><p>Number of cycles at the service load (cyclic test of the ISO 22675 type)</p></td>
+<td><p>≥ 1.8 million cycles (10000 steps/day × ~180 days)</p></td>
+<td><p>N/A (lower limit)</p></td>
+<td><p>F0</p></td>
+</tr>
+<tr>
+<td><p>CF12</p></td>
+<td><p>Do not slip on common floor surfaces (indoors, outdoors, wet floors)</p></td>
+<td><p>Sole / ground friction coefficient</p></td>
+<td><p>μ ≥ 0.5</p></td>
+<td><p>N/A (lower limit)</p></td>
+<td><p>F1</p></td>
+</tr>
+<tr>
+<td><p>CF13</p></td>
+<td><p>Have no sharp edges or burrs that could injure the child or anyone else</p></td>
+<td><p>Minimum blend radius on accessible edges</p></td>
+<td><p>R ≥ 1 mm on all external edges</p></td>
+<td><p>N/A</p></td>
+<td><p>F2</p></td>
+</tr>
+<tr>
+<td><p>CF14</p></td>
+<td><p>Keep a stable mechanical behaviour over the usual outdoor temperature range, from sub-zero winter cold to summer heat, so that the gait is the same in every season</p></td>
+<td><p>Operating temperature range</p><p>Allowable variation in stiffness K</p></td>
+<td><p>− 10 °C to + 50 °C</p><p>≤ 15%</p></td>
+<td><p>± 5 °C</p><p>—</p></td>
+<td><p>F1</p></td>
+</tr>
+<tr>
+<td><p>CF15</p></td>
+<td><p>Be sized for an activity level consistent with the capabilities of the chosen material and process</p></td>
+<td><p>Functional classification (K-level)</p></td>
+<td><p>K3</p></td>
+<td><p>N/A</p></td>
+<td><p>F0</p></td>
+</tr>
+<tr>
+<td><p>CF16</p></td>
+<td><p>Reproduce the ankle range of motion observed in the reference gait, to limit compensation at the knee and hip</p></td>
+<td><p>Maximum dorsiflexion angle</p><p>Maximum plantar flexion angle</p><p>Verification: bending test or calculation of the deformed shape of the foot under the reference load, compared with the angles measured in the lab</p></td>
+<td><p>Dorsiflexion: value measured in the lab on the non-amputee subject (to be completed after the lab)</p><p>Plantar flexion: value measured in the lab on the non-amputee subject (to be completed after the lab)</p></td>
+<td><p>± 2° to ± 3° (to be confirmed from the scatter of the measurements)</p></td>
+<td><p>F1</p></td>
+</tr>
+</tbody></table></div>
+<h2>Explanation of the functions</h2>
+<p>MF — Main function — Allow the child to move around every day</p>
+<p>This is the core service function of the prosthetic foot: it must carry the body weight, provide stability at every step, and propel the step by returning the energy stored during stance — the very principle of an energy-storing-and-returning (ESAR) foot, without which the child would compensate with extra metabolic effort at the hip and knee. The reference weight (108 kg, i.e. 1059 N with g = 9.81 m/s²) includes a dynamic factor for the impacts of walking and running, with a safety margin (the actual child weighs 27 kg). The stiffness K directly governs the comfort, energy return and safety of the device. It has now been determined: gait analysis sets a target deflection of 23 mm under the 270 N reference load (ankle angle of 8°), i.e. K = 270 / 23 ≈ 11.7 N/mm. The test of the final part gives 22.94 mm at 270 N, i.e. a stiffness of 11.8 N/mm, in line with the target. The energy return coefficient (≥ 80%) follows the usual order of magnitude of commercial ESAR feet. This function is classed F0 (rigid) because it concerns the user's safety: no flexibility is tolerated on load-bearing capacity.</p>
+<p>CF1 — Withstand the outdoor environment</p>
+<p>The foot must keep its mechanical performance and integrity under the typical outdoor conditions of a child's life (puddles, sand, splashes, rain). The IP55 rating guarantees protection against dust and water jets, which amply covers everyday use without oversizing to a marine level. This function is classed F1 (low flexibility): the level may vary slightly depending on design constraints (available materials, printing process) without calling the function itself into question.</p>
+<p>CF2 — Allow the foot to be assembled to the attachment “cone”</p>
+<p>This interface function provides the mechanical connection between the prosthetic foot and the residual limb (via the attachment cone). The chosen solution — an M5 thread on a 30 mm square bolt pattern — must ensure a reliable assembly that can be dismantled if needed and is compatible with common prosthetic attachment standards. The ± 0.1 mm tolerance reflects a precise machining/printing requirement to ensure interchangeability and avoid any harmful mechanical play. Classed F1, this function allows some adjustment of the dimensions as long as the assembly remains functional.</p>
+<p>CF3 — One-piece part</p>
+<p>The foot must be designed as a single part, with no assembly of multiple components. This constraint simplifies manufacturing (a single print run), reduces the risk of failure at interfaces (no screws, glue or extra mechanical connection to monitor) and fits the additive manufacturing logic of the project. Classed F0 (rigid), because it is a structuring design requirement that governs the whole architecture of the part — in particular the absence of any post-manufacturing mechanical setting or adjustment, which is therefore deliberately not sought in this project.</p>
+<p>CF4 — Cushion foot strike</p>
+<p>Cushioning at heel strike is obtained by the elastic bending of the part itself (no dedicated damping element, consistent with the one-piece requirement of CF3). This function is therefore directly governed by the stiffness K defined in the MF: it is not an independent design parameter, but a mechanical consequence of the same stiffness choice. This is why CF4 is classed F0: the cushioning cannot be adjusted without changing K, and therefore without also affecting the main function. With the project data, K ≈ 11.7 N/mm (270 N for 23 mm of deflection, see MF); the final part measures 11.8 N/mm.</p>
+<p>CF5 — Part produced by additive manufacturing</p>
+<p>The foot will be made by 3D printing, which imposes specific geometric constraints (overhang angles, minimum thicknesses, print orientation). Given the likely complexity of the shape (octopus-type structure), the use of print supports is anticipated and accepted as a manufacturing parameter, rather than requiring a design with no supports at all. Classed F1, this function leaves flexibility in the printing strategy (with or without supports, orientation) as long as the final part meets the other requirements.</p>
+<p>CF6 — Match the user's shoe size at a reasonable height</p>
+<p>The foot must fit into a size 35 (EU) shoe, with a vertical envelope compatible with normal footwear. The target height (22.4 cm, or 11.2 cm depending on the zone considered) follows directly from the shoe size through a proportional ratio. A tolerance of ± 4 mm absorbs variations due to the internal design (material thickness, clearance for the flexing mechanism) without compromising the fit in the shoe. Classed F1, this function allows a reasonable margin of adjustment.</p>
+<p>CF7 — Everyday use</p>
+<p>The foot must withstand intensive everyday use for at least 6 months without any degradation that compromises its function. Based on an assumption of 10000 steps per day (a deliberately conservative assumption for an 8-year-old child, whose actual activity may be higher), this represents about 1.8 million load cycles over the period — see CF11 for the formal definition of this fatigue test. This 6-month minimum is directly linked to the replacement cycle dictated by the growth of the child's foot (see CF9): there is therefore no need to aim for a much longer structural service life. Classed F1, the service life is a minimum requirement (≥ 6 months) that can be exceeded without any problem.</p>
+<p>CF8 — Appearance suited to an 8-year-old child</p>
+<p>Beyond the technical function, the child's psychological and aesthetic acceptance of the device is a success criterion for the project. It is assessed using a Likert scale adapted to the user's age (ugly – not great – OK – nice – really nice), with a minimum required level of “OK” (acceptable). Classed F2 (high flexibility), this function remains secondary to the mechanical and safety requirements, and allows wide latitude in its implementation (colours, shapes, finishes).</p>
+<p>CF9 — Follow the child's growth cycle</p>
+<p>Unlike an adult prosthesis, the prosthetic foot of an 8-year-old child must be replaced as their foot grows, regardless of the mechanical wear of the part. The 6-month minimum set in CF7 is therefore not an arbitrary fatigue limit: it corresponds to the realistic replacement cycle at this age. This function justifies, after the fact, why it is pointless — and therefore uneconomical in mass and material — to oversize the part far beyond this period. Classed F1, a slight variation in the actual cycle (individual growth) is acceptable without calling the design into question.</p>
+<p>CF10 — Mass of the part</p>
+<p>The weight of the foot directly affects the child's metabolic effort when walking (linked to the propulsion function of the MF): the lighter the part, the lower the energy expenditure at the hip at each step. The bare composite blades (with no cosmetic foam or separate adapter) seen in the patents studied generally weigh between 150 g and 250 g in adult sizes; in a child's size (35 EU) and with an integrated one-piece architecture (no add-on adapter), a significantly lower mass is achievable. The target chosen is a mass below 250 g: PLA (density ≈ 1.24 g/cm³, mechanically weaker than the PA12 or carbon fibre used in most of the patents analysed) needs more material to withstand 1059 N, which limits the possible mass saving. The final part weighs 218 g. Classed F1, a slight overrun remains acceptable if the mechanical strength requires it.</p>
+<p>CF11 — Formal fatigue strength</p>
+<p>This function makes explicit and testable what was only a remark in CF7: the part must be validated by a cyclic test at the service load, over a number of cycles representative of real use over 6 months (≈ 1.8 million cycles for 10000 steps/day), based on the ISO 22675 protocol (cyclic testing of prosthetic feet) in addition to the ISO 10328 type static test. As PLA is more sensitive to fatigue and crack propagation than PA12 or carbon composites, this test is decisive in validating the choice of material and geometry. Classed F0 (rigid) because it directly concerns the user's safety in prolonged use.</p>
+<p>CF12 — Grip on the ground</p>
+<p>The foot must not slip during stance, whether on a smooth indoor floor, a wet outdoor surface or a slippery surface (tiles, wet grass). A sole/ground friction coefficient μ ≥ 0.5 corresponds to the usual values for everyday footwear (reference of the EN 13287 type). Depending on the surface texture obtained by additive manufacturing in PLA, a surface treatment or an add-on sole may be needed to achieve it. Classed F1, the technical solution (native texture, treatment, add-on part) remains open as long as the friction criterion is met.</p>
+<p>CF13 — Edge safety</p>
+<p>As the part is handled and worn by a child, no sharp edges or print burrs may remain on accessible areas (risk of cuts, snagging clothes). A minimum radius of 1 mm on all external edges is a design rule that is easy to check on the CAD model and to inspect after printing/post-processing. Classed F2 (high flexibility), this requirement has no impact on the mechanical sizing and can be adjusted freely as long as the minimum threshold is respected.</p>
+<p>CF14 — Mechanical stability with temperature</p>
+<p>Unlike CF1 (sealing against liquids and solids), this function concerns the stability of the part's mechanical behaviour with ambient temperature, so that the child walks the same way in midwinter (sometimes below freezing) as in hot summer weather. PLA is particularly affected: its relatively low glass transition temperature (≈ 55–60 °C) can be approached by a dark object left in the sun, with a risk of creep or loss of stiffness, while cold tends to make it more brittle. The range chosen (− 10 °C to + 50 °C) covers the usual climatic conditions in France with a safety margin, for a variation in stiffness K limited to 15%. Classed F1, a slightly larger variation remains tolerable if it does not compromise safety (MF, CF11).</p>
+<p>CF15 — Activity level (K-level)</p>
+<p>This function sets the target performance level according to the usual functional classification in prosthetics (K0 to K4). Given the design choices — a one-piece part with no stiffness adjustment or dedicated damping element, PLA material (less resistant to fatigue and impact than the PA12 or carbon fibre used in the high-end ESAR feet of the patents studied), and a service life deliberately limited to 6 months — a K4 level (high-performance running/sport, reserved for specialised carbon blades) would not be consistent with the resources of the project. The K3 level (community ambulator with variable cadence, able to negotiate most everyday obstacles and keep up with a child's moderate play activities) is the best compromise between the real capabilities of the material/process and the functional needs of an 8-year-old child. Classed F0, this level sizes all the mechanical requirements of the specification and cannot be raised without revisiting the choice of material.</p>
+<p>CF16 — Reproduce the ankle range of motion</p>
+<p>The prosthetic foot must approach the maximum dorsiflexion and plantar flexion angles recorded during the reference gait of a non-amputee subject. These measurements will be taken in the lab and entered in the specification to set the target levels. Compliance can be checked by a bending test or by calculating the deformed shape of the foot under the reference load, then comparing the angles obtained with the lab measurements. The tolerance, provisionally estimated at between ± 2° and ± 3°, will be confirmed from the scatter of the measurements. The function is classed F1: the levels may be adjusted from the experimental results, while seeking to limit compensation at the knee and hip.</p>
+</body></html>

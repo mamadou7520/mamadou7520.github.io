@@ -672,3 +672,9 @@ body.en-depart .barre { transition: opacity .5s ease; opacity: 0; }
 .plaque-logo--grande { gap: 1.2rem; padding: .7rem 1.3rem; }
 .plaque-logo--grande img { height: 46px; }
 .plaque-logo--grande img[src*="genavir"] { height: 40px; }
+
+/* ---------- Sélecteur de langue FR / EN ---------- */
+.langue { display: inline-flex; align-items: center; gap: 2px; padding: 2px; margin-left: .3rem; border: 1px solid color-mix(in srgb, currentColor 28%, transparent); border-radius: 999px; font-family: var(--f-data, "IBM Plex Mono", monospace); font-size: .64rem; letter-spacing: .12em; line-height: 1; text-transform: uppercase; }
+.langue a { display: block; padding: .32rem .55rem; border-radius: 999px; color: inherit !important; text-decoration: none; opacity: .62; transition: opacity .2s, background .2s; }
+.langue a:hover { opacity: 1; }
+.langue a[aria-current] { opacity: 1; background: var(--accent); color: #fff !important; }

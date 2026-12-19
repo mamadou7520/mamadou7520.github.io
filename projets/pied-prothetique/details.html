@@ -70,8 +70,9 @@
         });
     </script>
     <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../../assets/css/portfolio.css?v=20261215f">
-    <link rel="stylesheet" href="../../assets/css/rapport.css?v=20261215f">
+    <link rel="stylesheet" href="../../assets/css/portfolio.css?v=20261219a">
+    <link rel="stylesheet" href="../../assets/css/rapport.css?v=20261219a">
+<script>function choisirLangue(a,l){try{localStorage.setItem("langue",l)}catch(e){}location.href=a.getAttribute("href").split("#")[0]+location.hash;return false}(function(){try{var p=localStorage.getItem("langue"),l=document.documentElement.lang;if(!p||p===l)return;var u=location.pathname;if(/\/$/.test(u))u+="index.html";var v=l==="fr"?u.replace(/\.html$/,".en.html"):u.replace(/\.en\.html$/,".html");if(v!==u)location.replace(v+location.search+location.hash)}catch(e){}})()</script>
 </head>
 
 <body class="pied-clair h-full bg-slate-100 text-slate-800 font-sans antialiased overflow-hidden flex flex-col">
@@ -88,6 +89,7 @@
             <a href="../../index.html#projets">Tous les projets</a>
             <a href="index.html">Aperçu</a>
             <button id="methodology-btn" onclick="openMethodologyModal()">Méthodologie</button>
+    <span class="langue" role="group" aria-label="Langue / Language"><a href="details.html" hreflang="fr" lang="fr" aria-current="true" onclick="return choisirLangue(this,'fr')">FR</a><a href="details.en.html" hreflang="en" lang="en" onclick="return choisirLangue(this,'en')">EN</a></span>
         </nav>
     </header>
 <!-- ENTETE:fin -->
